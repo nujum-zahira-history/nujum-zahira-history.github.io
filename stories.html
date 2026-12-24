@@ -2,158 +2,280 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>صور الحكايات</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صور الحكايات — النُّجُومُ الزَّاهِرَةُ</title>
+<meta name="description" content="النجوم الزاهرة — ٢٩ صورة من حكايات الكتاب">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%230B1220%22%2F%3E%3Cpath%20d%3D%22M32%208%2037.5%2026.5%2056%2032%2037.5%2037.5%2032%2056%2026.5%2037.5%208%2032%2026.5%2026.5Z%22%20fill%3D%22%23C9A227%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background:#0b1e3a; color:#f4ecd8; font-family: Georgia, "Times New Roman", serif; line-height:1.7; }
-  header { text-align:center; padding:2.5rem 1rem 1.5rem; border-bottom:3px solid #c9a227; }
-  header h1 { color:#c9a227; font-size:2.2rem; }
-  header p { color:#d8cfae; }
-  nav { text-align:center; padding:1rem; }
-  nav a { color:#c9a227; text-decoration:none; margin:0 .7rem; font-weight:bold; }
-  main { max-width:1000px; margin:0 auto; padding:1rem 1rem 3rem; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:.9rem; }
-  .card { background:#12294d; border:1px solid #c9a227; border-radius:10px; overflow:hidden; display:block; }
-  .card img { width:100%; height:auto; display:block; }
-  .cap { text-align:center; color:#c9a227; font-size:.95rem; padding:.35rem 0 .5rem; }
-  .lang { text-align:right; padding:.6rem 1rem; }
-  .lang a { color:#c9a227; }
-  footer { text-align:center; color:#d8cfae; padding:1.5rem 1rem; }
-  @media (max-width:600px) { header h1 { font-size:1.6rem; } .grid { grid-template-columns:repeat(2,1fr); gap:.6rem; } }
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#0B1220;--ink2:#0E1728;--card:#131E33;--line:#24344F;
+  --gold:#C9A227;--goldlt:#E3C565;--ivory:#F3EFE6;--muted:#B8C0CF;
+  --paper:#F6F1E7;--paperink:#1B2432;--papermuted:#55503F;
+  --max:1120px;--r:16px;
+  --display:"Amiri","Traditional Arabic",Georgia,serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",system-ui,sans-serif;
+}
+html[lang="en"]{--display:"Cormorant Garamond",Georgia,serif;--body:Inter,system-ui,sans-serif}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--body);
+  font-size:17px;line-height:1.9;font-weight:400;-webkit-font-smoothing:antialiased}
+html[lang="en"] body{line-height:1.75}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--goldlt)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--goldlt);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(201,162,39,.35)}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;background:var(--gold);color:#12182A;
+  padding:10px 18px;border-radius:999px;z-index:99;font-weight:700;text-decoration:none}
+.skip:focus{inset-inline-start:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+@media(min-width:768px){.wrap{padding:0 32px}}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.93);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:var(--max);margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:18px}
+@media(min-width:768px){.hwrap{padding:0 32px}}
+.brand{font-family:var(--display);font-size:1.35rem;color:var(--gold);text-decoration:none;
+  font-weight:700;white-space:nowrap;margin-inline-end:auto;letter-spacing:0}
+html[lang="en"] .brand{font-size:1.5rem}
+.nav{display:none;gap:24px;font-size:.95rem}
+@media(min-width:960px){.nav{display:flex}}
+.nav a{color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:color .18s,border-color .18s}
+.nav a:hover{color:var(--ivory);border-color:var(--gold)}
+.hactions{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;
+  font-size:.88rem;padding:8px 12px;border:1px solid var(--line);border-radius:999px;min-height:40px}
+.lang:hover{color:var(--ivory);border-color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;
+  padding:0 26px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;
+  transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:#E60000;color:#fff}
+.btn-primary:hover{background:#CC0000;transform:translateY(-1px);box-shadow:0 10px 24px rgba(230,0,0,.28)}
+.btn-ghost{border:1px solid rgba(201,162,39,.55);color:var(--ivory);background:transparent}
+.btn-ghost:hover{background:rgba(201,162,39,.10);border-color:var(--gold)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:.88rem;gap:8px}
+.btn-sm svg{width:16px;height:16px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  padding:56px 0 44px;background:radial-gradient(120% 90% at 80% -10%,rgba(201,162,39,.14),transparent 60%)}
+@media(min-width:900px){.hero{padding:104px 0 80px}}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2523C9A227%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M60%206%2068%2044%20106%2052%2068%2060%2060%2098%2052%2060%2014%2052%2052%2044Z%22%2F%3E%3Cpath%20d%3D%22M22%2022%2046%2046%2022%2070%2046%2046%2070%2070%2046%2046Z%22%20opacity%3D%22.5%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2252%22%20r%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  background-size:120px 120px;opacity:.10;pointer-events:none}
+.hero .wrap{position:relative}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(201,162,39,.45);
+  color:var(--goldlt);border-radius:999px;padding:6px 15px;font-size:.8rem;line-height:1.6}
+.chip svg{width:14px;height:14px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.15rem,5.6vw,4rem);
+  line-height:1.14;margin:20px 0 0;color:var(--ivory);letter-spacing:0}
+html[lang="en"] h1{line-height:1.05}
+@media(max-width:700px){h1{line-height:1.44}html[lang="en"] h1{line-height:1.16}}
+.sub{font-family:var(--display);color:var(--goldlt);font-size:clamp(1rem,2.2vw,1.35rem);
+  margin:10px 0 0;line-height:1.5}
+.lead{color:var(--muted);font-size:1.02rem;max-width:46ch;margin:16px 0 0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stats{display:flex;flex-wrap:wrap;margin-top:38px;border-top:1px solid var(--line);padding-top:22px}
+.stat{padding-inline-end:26px;margin-inline-end:26px;border-inline-end:1px solid var(--line)}
+.stat:last-child{border-inline-end:0;margin-inline-end:0;padding-inline-end:0}
+.stat b{display:block;font-family:var(--display);font-size:1.7rem;line-height:1.2;color:var(--gold);font-weight:700}
+.stat span{font-size:.78rem;color:var(--muted);letter-spacing:.02em}
+
+.medal{position:absolute;inset-inline-end:-90px;top:50%;transform:translateY(-50%);
+  width:clamp(280px,34vw,440px);aspect-ratio:1/1;color:var(--gold);opacity:.16;pointer-events:none;display:none}
+@media(min-width:960px){.medal{display:block}}
+.medal svg{width:100%;height:100%}
+.hero .copy{position:relative;z-index:1;max-width:min(100%,760px)}
+@media(min-width:960px){.hero .copy{max-width:660px}}
+
+/* sections */
+.sec{padding:60px 0}
+@media(min-width:768px){.sec{padding:96px 0}}
+.eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin:0}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,3.6vw,2.5rem);
+  line-height:1.2;margin:.28em 0 .18em;color:var(--ivory)}
+.lede{color:var(--muted);max-width:62ch;margin:0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+.more{color:var(--gold);text-decoration:none;font-size:.92rem;display:inline-flex;align-items:center;gap:8px;
+  border-bottom:1px solid rgba(201,162,39,.4);padding-bottom:2px;white-space:nowrap}
+.more:hover{color:var(--goldlt);border-color:var(--goldlt)}
+.more svg{width:15px;height:15px}
+
+/* featured */
+.feature{display:grid;gap:0;background:var(--card);border:1px solid var(--line);border-radius:20px;
+  overflow:hidden;margin-top:30px}
+@media(min-width:820px){.feature{grid-template-columns:1.2fr 1fr}}
+.feature .thumb{aspect-ratio:16/9}
+.feature .fbody{padding:24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+@media(min-width:820px){.feature .fbody{padding:32px}}
+.feature h3{font-family:var(--display);font-size:clamp(1.25rem,2.6vw,1.8rem);line-height:1.35;margin:0;font-weight:700}
+.feature .yr{color:var(--goldlt);font-size:.85rem;margin:0}
+.feature .flink{margin-top:8px}
+
+/* thumb + play */
+.thumb{position:relative;overflow:hidden;background:#05080f}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.thumb .play{position:absolute;inset:0;display:grid;place-items:center}
+.thumb .play i{width:58px;height:58px;border-radius:50%;background:rgba(5,8,15,.55);
+  border:1px solid rgba(243,239,230,.5);display:grid;place-items:center;transition:transform .2s,background .2s}
+.thumb .play svg{width:20px;height:20px;color:#fff;margin-inline-start:3px}
+.thumb .num{position:absolute;top:10px;inset-inline-start:10px;background:var(--gold);color:#12182A;
+  font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;line-height:1.7}
+
+/* episode grid */
+.grid{display:grid;gap:16px;margin-top:30px;grid-template-columns:1fr}
+@media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+.ep{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;text-decoration:none;color:inherit;
+  transition:transform .2s,border-color .2s,box-shadow .2s}
+.ep:hover{transform:translateY(-4px);border-color:rgba(201,162,39,.6);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.ep:hover .thumb img{transform:scale(1.04)}
+.ep:hover .play i{background:rgba(201,162,39,.85);border-color:var(--goldlt)}
+.ep .thumb{aspect-ratio:16/9}
+.ep .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ep .yr{color:var(--goldlt);font-size:.78rem;line-height:1.6}
+.ep .t{font-weight:600;font-size:1.02rem;line-height:1.55;margin:0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ep .watch{margin-top:auto;padding-top:10px;color:var(--gold);font-size:.85rem;
+  display:inline-flex;align-items:center;gap:7px}
+.ep .watch svg{width:14px;height:14px}
+
+/* shorts */
+.band{background:var(--ink2);border-block:1px solid var(--line)}
+.slist{display:grid;gap:2px;margin-top:28px}
+@media(min-width:768px){.slist{grid-template-columns:1fr 1fr;column-gap:24px}}
+@media(min-width:1100px){.slist{grid-template-columns:1fr 1fr 1fr}}
+.srow{display:flex;align-items:center;gap:12px;padding:13px 10px;min-height:56px;
+  text-decoration:none;color:var(--ivory);font-size:.93rem;line-height:1.55;
+  border-bottom:1px solid var(--line);transition:background .18s,color .18s}
+.srow:hover{background:rgba(201,162,39,.07);color:var(--goldlt)}
+.srow .n{color:var(--gold);font-size:.78rem;min-width:2.4em;font-variant-numeric:tabular-nums}
+.srow .ic{width:18px;height:18px;flex:none;color:var(--gold);opacity:.85}
+details.more-list{margin-top:6px}
+details.more-list summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;
+  margin-top:22px;min-height:48px;padding:0 22px;border:1px solid rgba(201,162,39,.55);
+  border-radius:999px;color:var(--ivory);font-size:.92rem;font-weight:600}
+details.more-list summary::-webkit-details-marker{display:none}
+details.more-list summary:hover{background:rgba(201,162,39,.10)}
+details.more-list[open] summary{background:rgba(201,162,39,.10)}
+
+/* paper section */
+.paper{background:var(--paper);color:var(--paperink)}
+.paper h2{color:var(--paperink)}
+.paper .lede{color:var(--papermuted)}
+.paper .eyebrow{color:#8A6D14}
+.paper a{color:#7A5E0E}
+.paper .more{color:#7A5E0E;border-color:rgba(122,94,14,.35)}
+.twocol{display:grid;gap:32px;margin-top:30px}
+@media(min-width:860px){.twocol{grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}}
+.paper p{color:var(--papermuted);font-size:1.02rem}
+.paper p strong{color:var(--paperink)}
+.facts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:26px}
+.fact{border:1px solid rgba(27,36,50,.14);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.45)}
+.fact b{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#8A6D14;font-weight:700}
+.fact span{font-size:.95rem;color:var(--paperink)}
+.orn{max-width:340px;aspect-ratio:1/1;border-radius:20px;border:1px solid rgba(27,36,50,.12);
+  background:radial-gradient(120% 120% at 20% 10%,rgba(201,162,39,.20),transparent 60%),#EFE7D6;
+  display:grid;place-items:center;position:relative;overflow:hidden}
+.orn svg{width:58%;height:58%;color:#B08D2B;opacity:.85}
+.orn::after{content:"";position:absolute;inset:14px;border:1px solid rgba(176,141,43,.35);border-radius:12px}
+
+/* author */
+.author p{color:var(--muted);max-width:68ch}
+.author .fact{background:rgba(255,255,255,.035);border-color:var(--line)}
+.author .fact b{color:var(--gold)}
+.author .fact span{color:var(--ivory)}
+.src-label{color:var(--muted);font-size:.78rem;letter-spacing:.06em;margin:20px 0 0}
+.srcs{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:6px;direction:ltr;text-align:start;font-size:.82rem}
+.srcs a{color:var(--muted);text-decoration:none;word-break:break-all}
+.srcs a:hover{color:var(--goldlt)}
+
+/* subscribe band */
+.cta-band{border:1px solid rgba(201,162,39,.45);border-radius:24px;padding:40px 24px;text-align:center;
+  background:linear-gradient(180deg,rgba(201,162,39,.12),rgba(201,162,39,.01) 70%)}
+.cta-band h2{margin:0 0 8px}
+.cta-band p{color:var(--muted);margin:0 auto;max-width:44ch}
+.cta-band .btn{margin-top:24px}
+.note{color:var(--muted);font-size:.82rem;border-inline-start:2px solid var(--gold);
+  padding-inline-start:12px;margin-top:18px;max-width:60ch}
+
+/* footer */
+.ftr{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:.85rem}
+.ftr .fw{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+.ftr a{color:var(--muted);text-decoration:none}
+.ftr a:hover{color:var(--goldlt)}
+.ftr .fnav{display:flex;flex-wrap:wrap;gap:16px}
+
+/* motion: progressive enhancement only */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+  .hero .chip,.hero h1,.hero .sub,.hero .lead,.hero .ctas,.hero .stats{animation:rise .6s ease both}
+  .hero h1{animation-delay:.05s}.hero .sub{animation-delay:.1s}.hero .lead{animation-delay:.15s}
+  .hero .ctas{animation-delay:.2s}.hero .stats{animation-delay:.25s}
+  @supports (animation-timeline:view()){
+    .sec .wrap{animation:rise .7s linear both;animation-timeline:view();animation-range:entry 5% cover 22%}
+  }
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.shd{padding:56px 0 8px}
+@media(min-width:768px){.shd{padding:80px 0 8px}}
+.sgrid{display:grid;gap:12px;margin-top:28px;grid-template-columns:1fr 1fr}
+@media(min-width:680px){.sgrid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:1000px){.sgrid{grid-template-columns:repeat(4,1fr);gap:20px}}
+.scard{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);
+  background:#05080f;transition:transform .2s,border-color .2s,box-shadow .2s}
+.scard:hover{transform:translateY(-3px);border-color:rgba(201,162,39,.6);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.scard img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}
+.scard .cap{position:absolute;bottom:0;inset-inline:0;padding:10px 12px;
+  background:linear-gradient(0deg,rgba(5,8,15,.85),transparent);color:var(--ivory);font-size:.85rem}
+.snote{color:var(--muted);font-size:.85rem;border-inline-start:2px solid var(--gold);padding-inline-start:12px;margin-top:20px;max-width:62ch}
 </style>
 </head>
 <body>
-<div class="lang"><a href="stories-en.html">الْإِنْجِلِيزِيَّةُ</a></div>
-<header>
-  <h1>صور الحكايات</h1>
-  <p>النجوم الزاهرة — ٢٩ صورة من حكايات الكتاب</p>
-</header>
-<nav>
-  <a href="index.html">الرَّئِيسِيَّةُ</a>
-  <a href="index-en.html">الْإِنْجِلِيزِيَّةُ</a>
-</nav>
-<main>
-  <div class="note" style="background:#0b1e3a;border:1px dashed #c9a227;border-radius:8px;padding:.9rem;margin:0 0 1rem;">اضغط أي صورة تفتح بالحجم الكامل. الصور بترتيبها، والعنوان مكتوب جوه كل صورة.</div>
-  <div class="grid">
-      <a class="card" href="stories/01.jpg" target="_blank" rel="noopener">
-        <img src="stories/01.jpg" alt="حكاية ١" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١</div>
-      </a>
-      <a class="card" href="stories/02.jpg" target="_blank" rel="noopener">
-        <img src="stories/02.jpg" alt="حكاية ٢" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢</div>
-      </a>
-      <a class="card" href="stories/03.jpg" target="_blank" rel="noopener">
-        <img src="stories/03.jpg" alt="حكاية ٣" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٣</div>
-      </a>
-      <a class="card" href="stories/04.jpg" target="_blank" rel="noopener">
-        <img src="stories/04.jpg" alt="حكاية ٤" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٤</div>
-      </a>
-      <a class="card" href="stories/05.jpg" target="_blank" rel="noopener">
-        <img src="stories/05.jpg" alt="حكاية ٥" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٥</div>
-      </a>
-      <a class="card" href="stories/06.jpg" target="_blank" rel="noopener">
-        <img src="stories/06.jpg" alt="حكاية ٦" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٦</div>
-      </a>
-      <a class="card" href="stories/07.jpg" target="_blank" rel="noopener">
-        <img src="stories/07.jpg" alt="حكاية ٧" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٧</div>
-      </a>
-      <a class="card" href="stories/08.jpg" target="_blank" rel="noopener">
-        <img src="stories/08.jpg" alt="حكاية ٨" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٨</div>
-      </a>
-      <a class="card" href="stories/09.jpg" target="_blank" rel="noopener">
-        <img src="stories/09.jpg" alt="حكاية ٩" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٩</div>
-      </a>
-      <a class="card" href="stories/10.jpg" target="_blank" rel="noopener">
-        <img src="stories/10.jpg" alt="حكاية ١٠" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٠</div>
-      </a>
-      <a class="card" href="stories/11.jpg" target="_blank" rel="noopener">
-        <img src="stories/11.jpg" alt="حكاية ١١" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١١</div>
-      </a>
-      <a class="card" href="stories/12.jpg" target="_blank" rel="noopener">
-        <img src="stories/12.jpg" alt="حكاية ١٢" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٢</div>
-      </a>
-      <a class="card" href="stories/13.jpg" target="_blank" rel="noopener">
-        <img src="stories/13.jpg" alt="حكاية ١٣" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٣</div>
-      </a>
-      <a class="card" href="stories/14.jpg" target="_blank" rel="noopener">
-        <img src="stories/14.jpg" alt="حكاية ١٤" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٤</div>
-      </a>
-      <a class="card" href="stories/15.jpg" target="_blank" rel="noopener">
-        <img src="stories/15.jpg" alt="حكاية ١٥" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٥</div>
-      </a>
-      <a class="card" href="stories/16.jpg" target="_blank" rel="noopener">
-        <img src="stories/16.jpg" alt="حكاية ١٦" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٦</div>
-      </a>
-      <a class="card" href="stories/17.jpg" target="_blank" rel="noopener">
-        <img src="stories/17.jpg" alt="حكاية ١٧" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٧</div>
-      </a>
-      <a class="card" href="stories/18.jpg" target="_blank" rel="noopener">
-        <img src="stories/18.jpg" alt="حكاية ١٨" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٨</div>
-      </a>
-      <a class="card" href="stories/19.jpg" target="_blank" rel="noopener">
-        <img src="stories/19.jpg" alt="حكاية ١٩" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">١٩</div>
-      </a>
-      <a class="card" href="stories/20.jpg" target="_blank" rel="noopener">
-        <img src="stories/20.jpg" alt="حكاية ٢٠" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٠</div>
-      </a>
-      <a class="card" href="stories/21.jpg" target="_blank" rel="noopener">
-        <img src="stories/21.jpg" alt="حكاية ٢١" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢١</div>
-      </a>
-      <a class="card" href="stories/22.jpg" target="_blank" rel="noopener">
-        <img src="stories/22.jpg" alt="حكاية ٢٢" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٢</div>
-      </a>
-      <a class="card" href="stories/23.jpg" target="_blank" rel="noopener">
-        <img src="stories/23.jpg" alt="حكاية ٢٣" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٣</div>
-      </a>
-      <a class="card" href="stories/24.jpg" target="_blank" rel="noopener">
-        <img src="stories/24.jpg" alt="حكاية ٢٤" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٤</div>
-      </a>
-      <a class="card" href="stories/25.jpg" target="_blank" rel="noopener">
-        <img src="stories/25.jpg" alt="حكاية ٢٥" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٥</div>
-      </a>
-      <a class="card" href="stories/26.jpg" target="_blank" rel="noopener">
-        <img src="stories/26.jpg" alt="حكاية ٢٦" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٦</div>
-      </a>
-      <a class="card" href="stories/27.jpg" target="_blank" rel="noopener">
-        <img src="stories/27.jpg" alt="حكاية ٢٧" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٧</div>
-      </a>
-      <a class="card" href="stories/28.jpg" target="_blank" rel="noopener">
-        <img src="stories/28.jpg" alt="حكاية ٢٨" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٨</div>
-      </a>
-      <a class="card" href="stories/29.jpg" target="_blank" rel="noopener">
-        <img src="stories/29.jpg" alt="حكاية ٢٩" loading="lazy" decoding="async" width="900" height="1600">
-        <div class="cap">٢٩</div>
-      </a>
+<header class="hdr">
+  <div class="hwrap">
+    <a class="brand" href="index.html">النُّجُومُ الزَّاهِرَةُ</a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="index.html#episodes">الحلقات</a>
+      <a href="index.html#shorts">المقاطع</a>
+      <a href="index.html#book">عن الكتاب</a>
+      <a href="index.html#author">عن المؤلف</a>
+    </nav>
+    <div class="hactions">
+      <a class="lang" href="stories-en.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"/></svg>English</a>
+      <a class="btn btn-primary btn-sm" href="https://www.youtube.com/@mohmedsalhop656" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.8-1.8C19.3 5.1 12 5.1 12 5.1s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.8 1.8c1.5.4 8.8.4 8.8.4s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.2 23 12 23 12zM9.8 15.3V8.7l6.1 3.3-6.1 3.3z"/></svg>اشترك</a>
+    </div>
   </div>
+</header>
+<main id="main">
+<div class="shd"><div class="wrap">
+  <p class="eyebrow">الرئيسية</p>
+  <h2 style="margin-top:.2em">صور الحكايات</h2>
+  <p class="lede">النجوم الزاهرة — ٢٩ صورة من حكايات الكتاب</p>
+  <p class="snote">اضغط أي صورة تفتح بالحجم الكامل. الصور بترتيبها، والعنوان مكتوب جوه كل صورة.</p>
+</div></div>
+<div class="wrap"><div class="sgrid">
+<a class="scard" href="https://nujum-zahira-history.github.io/stories/01.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/01.jpg" alt="١" loading="eager" decoding="async" width="900" height="1600"><span class="cap">١</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/02.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/02.jpg" alt="٢" loading="eager" decoding="async" width="900" height="1600"><span class="cap">٢</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/03.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/03.jpg" alt="٣" loading="eager" decoding="async" width="900" height="1600"><span class="cap">٣</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/04.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/04.jpg" alt="٤" loading="eager" decoding="async" width="900" height="1600"><span class="cap">٤</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/05.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/05.jpg" alt="٥" loading="eager" decoding="async" width="900" height="1600"><span class="cap">٥</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/06.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/06.jpg" alt="٦" loading="eager" decoding="async" width="900" height="1600"><span class="cap">٦</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/07.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/07.jpg" alt="٧" loading="eager" decoding="async" width="900" height="1600"><span class="cap">٧</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/08.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/08.jpg" alt="٨" loading="eager" decoding="async" width="900" height="1600"><span class="cap">٨</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/09.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/09.jpg" alt="٩" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٩</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/10.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/10.jpg" alt="١٠" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٠</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/11.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/11.jpg" alt="١١" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١١</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/12.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/12.jpg" alt="١٢" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٢</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/13.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/13.jpg" alt="١٣" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٣</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/14.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/14.jpg" alt="١٤" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٤</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/15.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/15.jpg" alt="١٥" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٥</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/16.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/16.jpg" alt="١٦" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٦</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/17.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/17.jpg" alt="١٧" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٧</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/18.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/18.jpg" alt="١٨" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٨</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/19.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/19.jpg" alt="١٩" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">١٩</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/20.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/20.jpg" alt="٢٠" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٠</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/21.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/21.jpg" alt="٢١" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢١</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/22.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/22.jpg" alt="٢٢" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٢</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/23.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/23.jpg" alt="٢٣" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٣</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/24.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/24.jpg" alt="٢٤" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٤</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/25.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/25.jpg" alt="٢٥" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٥</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/26.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/26.jpg" alt="٢٦" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٦</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/27.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/27.jpg" alt="٢٧" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٧</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/28.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/28.jpg" alt="٢٨" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٨</span></a><a class="scard" href="https://nujum-zahira-history.github.io/stories/29.jpg" target="_blank" rel="noopener"><img src="https://nujum-zahira-history.github.io/stories/29.jpg" alt="٢٩" loading="lazy" decoding="async" width="900" height="1600"><span class="cap">٢٩</span></a>
+</div></div>
+<div style="height:64px"></div>
 </main>
-<footer>النجوم الزاهرة — ٢٩ صورة من حكايات الكتاب</footer>
+<footer class="ftr">
+  <div class="wrap fw">
+    <div>
+      <div style="font-family:var(--display);color:var(--gold);font-size:1.05rem">النُّجُومُ الزَّاهِرَةُ</div>
+      <div>حلقات ومقاطع من كتاب النجوم الزاهرة لابن تغري بردي.</div><div style="margin-top:6px">© ٢٠٢٦ — جميع الروايات منسوبة إلى ابن تغري بردي ومصادره.</div>
+    </div>
+    <div class="fnav"><a href="index.html">الرئيسية</a><a href="https://www.youtube.com/@mohmedsalhop656" target="_blank" rel="noopener">YouTube</a></div>
+  </div>
+</footer>
 </body>
 </html>

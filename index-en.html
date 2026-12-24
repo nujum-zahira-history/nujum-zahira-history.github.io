@@ -1,137 +1,494 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Al-Nujum al-Zahira</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brilliant Stars: History of Egypt &amp; Cairo</title>
+<meta name="description" content="Episodes and short clips telling the history of Egypt and Cairo as Ibn Taghribirdi wrote it in Al-Nujum al-Zahira, in Arabic and English.">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%230B1220%22%2F%3E%3Cpath%20d%3D%22M32%208%2037.5%2026.5%2056%2032%2037.5%2037.5%2032%2056%2026.5%2037.5%208%2032%2026.5%2026.5Z%22%20fill%3D%22%23C9A227%22%2F%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://nujum-zahira-history.github.io/index-en.html">
+<link rel="alternate" hreflang="ar" href="https://nujum-zahira-history.github.io/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brilliant Stars: History of Egypt &amp; Cairo">
+<meta property="og:description" content="Episodes and short clips telling the history of Egypt and Cairo as Ibn Taghribirdi wrote it in Al-Nujum al-Zahira, in Arabic and English.">
+<meta property="og:image" content="https://i.ytimg.com/vi/J6W2dluS4G0/hqdefault.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background:#0b1e3a; color:#f4ecd8; font-family: Georgia, "Times New Roman", serif; line-height:1.7; }
-  header { text-align:center; padding:2.5rem 1rem 1.5rem; border-bottom:3px solid #c9a227; }
-  header h1 { color:#c9a227; font-size:2.4rem; }
-  header p { color:#d8cfae; }
-  nav { text-align:center; padding:1rem; }
-  nav a { color:#c9a227; text-decoration:none; margin:0 .7rem; font-weight:bold; }
-  main { max-width:820px; margin:0 auto; padding:1rem 1.2rem 3rem; }
-  section { background:#12294d; border:1px solid #c9a227; border-radius:10px; padding:1.4rem; margin:1.2rem 0; }
-  h2 { color:#c9a227; margin-bottom:.7rem; font-size:1.5rem; }
-  ul { list-style:none; }
-  li { padding:.7rem 0; border-bottom:1px solid #2a4470; }
-  li:last-child { border-bottom:none; }
-  a.ep { color:#f4ecd8; text-decoration:none; font-weight:bold; }
-  a.ep:hover { color:#c9a227; }
-  .note { background:#0b1e3a; border:1px dashed #c9a227; border-radius:8px; padding:.9rem; margin-top:1rem; }
-  .btn { display:inline-block; background:#c9a227; color:#0b1e3a; padding:.8rem 1.8rem; border-radius:8px; text-decoration:none; font-weight:bold; font-size:1.1rem; }
-  .lang { text-align:right; padding:.6rem 1rem; }
-  .lang a { color:#c9a227; }
-  .src { word-break:break-all; }
-  .src a { color:#d8cfae; }
-  footer { text-align:center; color:#d8cfae; padding:1.5rem 1rem; }
-  @media (max-width:600px) { header h1 { font-size:1.8rem; } section { padding:1rem; } }
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#0B1220;--ink2:#0E1728;--card:#131E33;--line:#24344F;
+  --gold:#C9A227;--goldlt:#E3C565;--ivory:#F3EFE6;--muted:#B8C0CF;
+  --paper:#F6F1E7;--paperink:#1B2432;--papermuted:#55503F;
+  --max:1120px;--r:16px;
+  --display:"Amiri","Traditional Arabic",Georgia,serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",system-ui,sans-serif;
+}
+html[lang="en"]{--display:"Cormorant Garamond",Georgia,serif;--body:Inter,system-ui,sans-serif}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--body);
+  font-size:17px;line-height:1.9;font-weight:400;-webkit-font-smoothing:antialiased}
+html[lang="en"] body{line-height:1.75}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--goldlt)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--goldlt);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(201,162,39,.35)}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;background:var(--gold);color:#12182A;
+  padding:10px 18px;border-radius:999px;z-index:99;font-weight:700;text-decoration:none}
+.skip:focus{inset-inline-start:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+@media(min-width:768px){.wrap{padding:0 32px}}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.93);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:var(--max);margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:18px}
+@media(min-width:768px){.hwrap{padding:0 32px}}
+.brand{font-family:var(--display);font-size:1.35rem;color:var(--gold);text-decoration:none;
+  font-weight:700;white-space:nowrap;margin-inline-end:auto;letter-spacing:0}
+html[lang="en"] .brand{font-size:1.5rem}
+.nav{display:none;gap:24px;font-size:.95rem}
+@media(min-width:960px){.nav{display:flex}}
+.nav a{color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:color .18s,border-color .18s}
+.nav a:hover{color:var(--ivory);border-color:var(--gold)}
+.hactions{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;
+  font-size:.88rem;padding:8px 12px;border:1px solid var(--line);border-radius:999px;min-height:40px}
+.lang:hover{color:var(--ivory);border-color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;
+  padding:0 26px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;
+  transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:#E60000;color:#fff}
+.btn-primary:hover{background:#CC0000;transform:translateY(-1px);box-shadow:0 10px 24px rgba(230,0,0,.28)}
+.btn-ghost{border:1px solid rgba(201,162,39,.55);color:var(--ivory);background:transparent}
+.btn-ghost:hover{background:rgba(201,162,39,.10);border-color:var(--gold)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:.88rem;gap:8px}
+.btn-sm svg{width:16px;height:16px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  padding:56px 0 44px;background:radial-gradient(120% 90% at 80% -10%,rgba(201,162,39,.14),transparent 60%)}
+@media(min-width:900px){.hero{padding:104px 0 80px}}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2523C9A227%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M60%206%2068%2044%20106%2052%2068%2060%2060%2098%2052%2060%2014%2052%2052%2044Z%22%2F%3E%3Cpath%20d%3D%22M22%2022%2046%2046%2022%2070%2046%2046%2070%2070%2046%2046Z%22%20opacity%3D%22.5%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2252%22%20r%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  background-size:120px 120px;opacity:.10;pointer-events:none}
+.hero .wrap{position:relative}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(201,162,39,.45);
+  color:var(--goldlt);border-radius:999px;padding:6px 15px;font-size:.8rem;line-height:1.6}
+.chip svg{width:14px;height:14px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.15rem,5.6vw,4rem);
+  line-height:1.14;margin:20px 0 0;color:var(--ivory);letter-spacing:0}
+html[lang="en"] h1{line-height:1.05}
+@media(max-width:700px){h1{line-height:1.44}html[lang="en"] h1{line-height:1.16}}
+.sub{font-family:var(--display);color:var(--goldlt);font-size:clamp(1rem,2.2vw,1.35rem);
+  margin:10px 0 0;line-height:1.5}
+.lead{color:var(--muted);font-size:1.02rem;max-width:46ch;margin:16px 0 0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stats{display:flex;flex-wrap:wrap;margin-top:38px;border-top:1px solid var(--line);padding-top:22px}
+.stat{padding-inline-end:26px;margin-inline-end:26px;border-inline-end:1px solid var(--line)}
+.stat:last-child{border-inline-end:0;margin-inline-end:0;padding-inline-end:0}
+.stat b{display:block;font-family:var(--display);font-size:1.7rem;line-height:1.2;color:var(--gold);font-weight:700}
+.stat span{font-size:.78rem;color:var(--muted);letter-spacing:.02em}
+
+.medal{position:absolute;inset-inline-end:-90px;top:50%;transform:translateY(-50%);
+  width:clamp(280px,34vw,440px);aspect-ratio:1/1;color:var(--gold);opacity:.16;pointer-events:none;display:none}
+@media(min-width:960px){.medal{display:block}}
+.medal svg{width:100%;height:100%}
+.hero .copy{position:relative;z-index:1;max-width:min(100%,760px)}
+@media(min-width:960px){.hero .copy{max-width:660px}}
+
+/* sections */
+.sec{padding:60px 0}
+@media(min-width:768px){.sec{padding:96px 0}}
+.eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin:0}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,3.6vw,2.5rem);
+  line-height:1.2;margin:.28em 0 .18em;color:var(--ivory)}
+.lede{color:var(--muted);max-width:62ch;margin:0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+.more{color:var(--gold);text-decoration:none;font-size:.92rem;display:inline-flex;align-items:center;gap:8px;
+  border-bottom:1px solid rgba(201,162,39,.4);padding-bottom:2px;white-space:nowrap}
+.more:hover{color:var(--goldlt);border-color:var(--goldlt)}
+.more svg{width:15px;height:15px}
+
+/* featured */
+.feature{display:grid;gap:0;background:var(--card);border:1px solid var(--line);border-radius:20px;
+  overflow:hidden;margin-top:30px}
+@media(min-width:820px){.feature{grid-template-columns:1.2fr 1fr}}
+.feature .thumb{aspect-ratio:16/9}
+.feature .fbody{padding:24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+@media(min-width:820px){.feature .fbody{padding:32px}}
+.feature h3{font-family:var(--display);font-size:clamp(1.25rem,2.6vw,1.8rem);line-height:1.35;margin:0;font-weight:700}
+.feature .yr{color:var(--goldlt);font-size:.85rem;margin:0}
+.feature .flink{margin-top:8px}
+
+/* thumb + play */
+.thumb{position:relative;overflow:hidden;background:#05080f}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.thumb .play{position:absolute;inset:0;display:grid;place-items:center}
+.thumb .play i{width:58px;height:58px;border-radius:50%;background:rgba(5,8,15,.55);
+  border:1px solid rgba(243,239,230,.5);display:grid;place-items:center;transition:transform .2s,background .2s}
+.thumb .play svg{width:20px;height:20px;color:#fff;margin-inline-start:3px}
+.thumb .num{position:absolute;top:10px;inset-inline-start:10px;background:var(--gold);color:#12182A;
+  font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;line-height:1.7}
+
+/* episode grid */
+.grid{display:grid;gap:16px;margin-top:30px;grid-template-columns:1fr}
+@media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+.ep{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;text-decoration:none;color:inherit;
+  transition:transform .2s,border-color .2s,box-shadow .2s}
+.ep:hover{transform:translateY(-4px);border-color:rgba(201,162,39,.6);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.ep:hover .thumb img{transform:scale(1.04)}
+.ep:hover .play i{background:rgba(201,162,39,.85);border-color:var(--goldlt)}
+.ep .thumb{aspect-ratio:16/9}
+.ep .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ep .yr{color:var(--goldlt);font-size:.78rem;line-height:1.6}
+.ep .t{font-weight:600;font-size:1.02rem;line-height:1.55;margin:0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ep .watch{margin-top:auto;padding-top:10px;color:var(--gold);font-size:.85rem;
+  display:inline-flex;align-items:center;gap:7px}
+.ep .watch svg{width:14px;height:14px}
+
+/* shorts */
+.band{background:var(--ink2);border-block:1px solid var(--line)}
+.slist{display:grid;gap:2px;margin-top:28px}
+@media(min-width:768px){.slist{grid-template-columns:1fr 1fr;column-gap:24px}}
+@media(min-width:1100px){.slist{grid-template-columns:1fr 1fr 1fr}}
+.srow{display:flex;align-items:center;gap:12px;padding:13px 10px;min-height:56px;
+  text-decoration:none;color:var(--ivory);font-size:.93rem;line-height:1.55;
+  border-bottom:1px solid var(--line);transition:background .18s,color .18s}
+.srow:hover{background:rgba(201,162,39,.07);color:var(--goldlt)}
+.srow .n{color:var(--gold);font-size:.78rem;min-width:2.4em;font-variant-numeric:tabular-nums}
+.srow .ic{width:18px;height:18px;flex:none;color:var(--gold);opacity:.85}
+details.more-list{margin-top:6px}
+details.more-list summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;
+  margin-top:22px;min-height:48px;padding:0 22px;border:1px solid rgba(201,162,39,.55);
+  border-radius:999px;color:var(--ivory);font-size:.92rem;font-weight:600}
+details.more-list summary::-webkit-details-marker{display:none}
+details.more-list summary:hover{background:rgba(201,162,39,.10)}
+details.more-list[open] summary{background:rgba(201,162,39,.10)}
+
+/* paper section */
+.paper{background:var(--paper);color:var(--paperink)}
+.paper h2{color:var(--paperink)}
+.paper .lede{color:var(--papermuted)}
+.paper .eyebrow{color:#8A6D14}
+.paper a{color:#7A5E0E}
+.paper .more{color:#7A5E0E;border-color:rgba(122,94,14,.35)}
+.twocol{display:grid;gap:32px;margin-top:30px}
+@media(min-width:860px){.twocol{grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}}
+.paper p{color:var(--papermuted);font-size:1.02rem}
+.paper p strong{color:var(--paperink)}
+.facts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:26px}
+.fact{border:1px solid rgba(27,36,50,.14);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.45)}
+.fact b{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#8A6D14;font-weight:700}
+.fact span{font-size:.95rem;color:var(--paperink)}
+.orn{max-width:340px;aspect-ratio:1/1;border-radius:20px;border:1px solid rgba(27,36,50,.12);
+  background:radial-gradient(120% 120% at 20% 10%,rgba(201,162,39,.20),transparent 60%),#EFE7D6;
+  display:grid;place-items:center;position:relative;overflow:hidden}
+.orn svg{width:58%;height:58%;color:#B08D2B;opacity:.85}
+.orn::after{content:"";position:absolute;inset:14px;border:1px solid rgba(176,141,43,.35);border-radius:12px}
+
+/* author */
+.author p{color:var(--muted);max-width:68ch}
+.author .fact{background:rgba(255,255,255,.035);border-color:var(--line)}
+.author .fact b{color:var(--gold)}
+.author .fact span{color:var(--ivory)}
+.src-label{color:var(--muted);font-size:.78rem;letter-spacing:.06em;margin:20px 0 0}
+.srcs{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:6px;direction:ltr;text-align:start;font-size:.82rem}
+.srcs a{color:var(--muted);text-decoration:none;word-break:break-all}
+.srcs a:hover{color:var(--goldlt)}
+
+/* subscribe band */
+.cta-band{border:1px solid rgba(201,162,39,.45);border-radius:24px;padding:40px 24px;text-align:center;
+  background:linear-gradient(180deg,rgba(201,162,39,.12),rgba(201,162,39,.01) 70%)}
+.cta-band h2{margin:0 0 8px}
+.cta-band p{color:var(--muted);margin:0 auto;max-width:44ch}
+.cta-band .btn{margin-top:24px}
+.note{color:var(--muted);font-size:.82rem;border-inline-start:2px solid var(--gold);
+  padding-inline-start:12px;margin-top:18px;max-width:60ch}
+
+/* footer */
+.ftr{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:.85rem}
+.ftr .fw{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+.ftr a{color:var(--muted);text-decoration:none}
+.ftr a:hover{color:var(--goldlt)}
+.ftr .fnav{display:flex;flex-wrap:wrap;gap:16px}
+
+/* motion: progressive enhancement only */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+  .hero .chip,.hero h1,.hero .sub,.hero .lead,.hero .ctas,.hero .stats{animation:rise .6s ease both}
+  .hero h1{animation-delay:.05s}.hero .sub{animation-delay:.1s}.hero .lead{animation-delay:.15s}
+  .hero .ctas{animation-delay:.2s}.hero .stats{animation-delay:.25s}
+  @supports (animation-timeline:view()){
+    .sec .wrap{animation:rise .7s linear both;animation-timeline:view();animation-range:entry 5% cover 22%}
+  }
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="lang"><a href="index-ar.html">العربية</a></div>
-<header>
-  <h1>Al-Nujum al-Zahira</h1>
-  <p>Al-Nujum al-Zahira fi Muluk Misr wa'l-Qahira</p>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="hwrap">
+    <a class="brand" href="#top">Brilliant Stars</a>
+    <nav class="nav" aria-label="Site sections">
+      <a href="#episodes">Episodes</a>
+      <a href="#shorts">Shorts</a>
+      <a href="#book">The book</a>
+      <a href="#author">The author</a>
+      <a href="stories-en.html">Story images</a>
+    </nav>
+    <div class="hactions">
+      <a class="lang" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"/></svg>العربية</a>
+      <a class="btn btn-primary btn-sm" href="https://www.youtube.com/@mohmedsalhop656" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.8-1.8C19.3 5.1 12 5.1 12 5.1s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.8 1.8c1.5.4 8.8.4 8.8.4s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.2 23 12 23 12zM9.8 15.3V8.7l6.1 3.3-6.1 3.3z"/></svg>Subscribe</a>
+    </div>
+  </div>
 </header>
-<nav>
-  <a href="#home">Home</a>
-  <a href="#episodes">Episodes</a>
-  <a href="#shorts">Shorts</a>
-  <a href="stories-en.html">Story images</a>
-  <a href="#about-series">About the series</a>
-  <a href="#about-author">About the author</a>
-  <a href="#subscribe">Subscribe</a>
-</nav>
-<main>
-  <section id="home">
-    <h2>Home</h2>
-    <p>Narrated, illustrated episodes from Ibn Taghribirdi's book Al-Nujum al-Zahira fi Muluk Misr wa'l-Qahira, telling the history of Egypt and Cairo episode by episode, from the Islamic conquest on.</p>
-  </section>
 
-  <section id="episodes">
-    <h2>Episodes</h2>
-    <ul>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=6HhjuS197Ko">Episode 1: the conquest of Egypt</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=d62hoE1YX6Q">Episode 2: Amr ibn al-As, may Allah be pleased with him, the Conqueror Who Built Fustat</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=xlG3V1cT19s">Episode 3: Ibn Abi Sarh, may Allah be pleased with him, and the Battle of the Masts, What the Sources Say</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=Hj_oBzV1I4k">Episode 4: Four Months in Fustat: Qays ibn Saad, may Allah be pleased with him</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=cqccrwtzmvo">Episode 5: Malik al-Ashtar, may Allah have mercy on him, Appointed Governor of Egypt</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=YNhDv6VvX-A">Episode 6: Why Is This Grave Still Visited? Utba, Uqba ibn Amir, may Allah be pleased with him, and Egypt</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=5AQXg7m4TSE">Episode 7: Egypt's First Minaret? Maslama ibn Makhlad, may Allah be pleased with him</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=kdN48UEtdcc">Episode 8: Who Dug a Trench Outside Cairo? Said ibn Yazid and Ibn Jahdam</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=kL-uX2sc0nA">Episode 9: Why Was the First Islamic Coin Struck, and Who Struck It? Abd al-Aziz ibn Marwan in Egypt</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=nmI2jrV5XTA">Episode 10: Why Was the Governor of Egypt Ordered to Erase His Uncle's Traces? Abd Allah ibn Abd al-Malik in Egypt</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=KgT79rlIvSo">Episode 11: Why Did Egypt Pray Friday in a Honey Market for Two Years? Qurra ibn Sharik, Governor of Egypt</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=ZXt4pw2TGE8">Episode 12: "Milk the Blood Until It Runs Dry": Abd al-Malik ibn Rifa'a, Governor of Egypt</a></li>
-      <li><a class="ep" href="https://www.youtube.com/watch?v=YI4HnP8sQak">Episode 13: Umar ibn Abd al-Aziz's Justice in Egypt</a></li>
-     <li><a class="ep" href="https://www.youtube.com/watch?v=5oFbOIlUL6Q">Episode 14: Why Did the Caliph Order Every Statue in Egypt Broken? Hanzala ibn Safwan</a></li>
-     <li><a class="ep" href="https://www.youtube.com/watch?v=uXt7IrorBtU">Episode 15: The Caliph Took Two Million Dinars From His Scribes</a></li>
-           <li><a class="ep" href="https://www.youtube.com/watch?v=vrDL2NSQc74">Episode 16: Ransoming 4,600 Captives in One Day, Year 231 AH</a></li>
-     <li><a class="ep" href="https://www.youtube.com/watch?v=A_iekLvksUQ">Episode 17: The Earthquake That Brought Down the Minaret of Damascus, Years 233 and 234 AH</a></li>
-<li><a class="ep" href="https://www.youtube.com/watch?v=SSk8HaW6624">Episode 18: Two Governors of Egypt and Four Great Men Gone, Year 235 AH</a></li>
-     <li><a class="ep" href="https://www.youtube.com/watch?v=l_D_V5Vp9Fc">Episode 19: The Commander of Damascus Killed by a Mule, Year 236 AH</a></li>
-          <li><a class="ep" href="https://www.youtube.com/watch?v=00IaklADzao">Episode 20: A Judge Beaten Twenty Lashes Every Day, Year 237 AH</a></li>
-     <li><a class="ep" href="https://www.youtube.com/watch?v=ZOhI_dD-fXQ">Episode 21: Three Hundred Byzantine Ships at Damietta, Year 238 AH</a></li>
-     <li><a class="ep" href="https://www.youtube.com/watch?v=5pXk9gqECCs">Episode 22: A Thousand Villages Burned, Thirteen Villages Sunk, Years 239-240 AH</a></li>
-         <li><a class="ep" href="https://www.youtube.com/watch?v=J6W2dluS4G0">Episode 23: The Year 241 AH: The Night the Sky Shook, and the Death of Imam Ahmad ibn Hanbal</a></li>
-</ul>
-    <p>New episodes are added daily on YouTube.</p>
-  </section>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="medal" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="78" opacity=".55"/><path d="M100 8 116 78 186 100 116 122 100 192 84 122 14 100 84 78Z"/><path d="M100 34 110 84 160 100 110 116 100 166 90 116 40 100 90 84Z" opacity=".7"/><circle cx="100" cy="100" r="10"/><circle cx="100" cy="100" r="26" opacity=".5"/><path d="M100 0v14M100 186v14M0 100h14M186 100h14" opacity=".6"/></svg></div>
+    <div class="copy">
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2.5 14.6 9 21.5 12 14.6 15 12 21.5 9.4 15 2.5 12 9.4 9Z"/></svg>A daily history series from Ibn Taghribirdi</span>
+    <h1>Brilliant Stars: History of Egypt &amp; Cairo</h1>
+    <p class="sub">Narrated, illustrated episodes from Ibn Taghribirdi, year by year</p>
+    <p class="lead">The history of Egypt and Cairo from the Islamic conquest onward, told episode by episode as Ibn Taghribirdi reported it from his sources.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://www.youtube.com/@mohmedsalhop656" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.8-1.8C19.3 5.1 12 5.1 12 5.1s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.8 1.8c1.5.4 8.8.4 8.8.4s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.2 23 12 23 12zM9.8 15.3V8.7l6.1 3.3-6.1 3.3z"/></svg>Subscribe on YouTube</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=J6W2dluS4G0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg>Watch the latest episode</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>23</b><span>full episodes</span></div>
+      <div class="stat"><b>23</b><span>short clips</span></div>
+      <div class="stat"><b>2</b><span>languages</span></div>
+    </div>
+    </div>
+  </div>
+</section>
 
-  <section id="shorts">
-    <h2>Shorts</h2>
-    <ul>
-<li><a class="ep" href="https://www.youtube.com/shorts/9u2_v17IyiA">Dead or dismissed? An Egyptian governor the books disagree on</a></li>
-      <li><a class="ep" href="https://www.youtube.com/shorts/5j5IHaQ1t-k">Why Did the Conquest Wait Seven Months at One Fortress?</a></li>
-      <li><a class="ep" href="https://www.youtube.com/shorts/mCRwvzPhXzw">Why Was This Battle Called the Battle of the Masts?</a></li>
-      <li><a class="ep" href="https://www.youtube.com/shorts/UvowVmF5VAk">Why Did a Governor of Egypt Order His Name Written on the Minarets?</a></li>
-      <li><a class="ep" href="https://www.youtube.com/shorts/F2vxwX95584">A New Governor Rode Into Egypt... and One Man Said a Line the Book Kept</a></li>
-      <li><a class="ep" href="https://www.youtube.com/shorts/_G51EItW4zQ">Why did Umar, may Allah be pleased with him, order a pulpit broken?</a></li>
-      <li><a class="ep" href="https://www.youtube.com/shorts/Kszy1F24u7g">The fortress that held out for seven months</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/NOzl1BFEz94">A Dying Caliph's Last Letter</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/XOSEKYuaIAU">Egypt's governor, never appointed: Hanzala ibn Safwan reached Egypt through his brother's deputy appointment</a></li>
-         <li><a class="ep" href="https://www.youtube.com/shorts/26sZbNT_u4A">A king of India wrote to the caliph: Umar ibn Abd al-Aziz, may God have mercy on him, and the letter from the king of India</a></li>
-<li><a class="ep" href="https://www.youtube.com/shorts/iolqEbsHf1o">The caliph's answer to earthquakes: Umar ibn Abd al-Aziz, may God have mercy on him</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/tHAxnYYp4sk">A slave in Medina whom many quoted</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/tslZVEqtFvE">A jar of water that led to a canal</a></li>
-           <li><a class="ep" href="https://www.youtube.com/shorts/hS7H-LJjEUI">He Reached Egypt Too Sick to Pray: Abd al-Malik ibn Rifa'a</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/2uvjlMoc9Yk">Fifty days of wind: Year 234 AH</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/pCCoR4yUDyw">O Lord, a Head for a Head — Suraij ibn Yunus | Year 235 AH</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/1RggUZThZfo">THE EARTHQUAKE</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/zY2KDdw5QK0">THE FORTRESS OF MARAND | Year 236 AH</a></li>
-          <li><a class="ep" href="https://www.youtube.com/shorts/bh4yoiwv6T4">A Vizier from a House of Magians</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/0UPThyHU758">Year 237 AH: The Palace of the Bride at Samarra</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/7RywcEnSan8">Year 238 AH: Three Hundred Ships on Damietta</a></li>
-     <li><a class="ep" href="https://www.youtube.com/shorts/VwxlLBYFZsQ">Years 239-240 AH: A Cry from the Sky in Khallat</a></li>
-         <li><a class="ep" href="https://www.youtube.com/shorts/6XJb-jbCHag">242 AH: A White Bird Spoke at Aleppo</a></li>
-</ul>
-  </section>
+<section class="sec" id="latest">
+  <div class="wrap">
+    <p class="eyebrow">Latest episode</p>
+    <div class="feature">
+      <div class="thumb">
+        <img src="https://i.ytimg.com/vi/J6W2dluS4G0/hqdefault.jpg" alt="" width="480" height="270" fetchpriority="high" decoding="async">
+        <span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span>
+      </div>
+      <div class="fbody">
+        <span class="num" style="align-self:flex-start">Episode 23</span>
+        <h3>The Year 241 AH: The Night the Sky Shook, and the Death of Imam Ahmad ibn Hanbal</h3>
+        
+        <p class="lede" style="font-size:.95rem">Each episode starts from the book and credits the account to Ibn Taghribirdi and his sources.</p>
+        <a class="btn btn-ghost btn-sm flink" href="https://www.youtube.com/watch?v=J6W2dluS4G0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg>Watch on YouTube</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <section id="about-series">
-    <h2>About the series and the source</h2>
-    <p>This series is based on Ibn Taghribirdi's book Al-Nujum al-Zahira fi Muluk Misr wa'l-Qahira. Narrations are attributed to Ibn Taghribirdi and to the sources he transmitted from, episode by episode, from the Islamic conquest on.</p>
-  </section>
+<section class="sec" id="episodes" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Full episodes</p>
+        <h2>Episodes</h2>
+        <p class="lede">Twenty-three episodes so far, newest first. Every episode is on YouTube, and new ones are added daily.</p>
+      </div>
+      <a class="more" href="https://www.youtube.com/@mohmedsalhop656/videos" target="_blank" rel="noopener">All episodes on YouTube <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="grid">
+<a class="ep" href="https://www.youtube.com/watch?v=J6W2dluS4G0" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/J6W2dluS4G0/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 23</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">The Year 241 AH: The Night the Sky Shook, and the Death of Imam Ahmad ibn Hanbal</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=5pXk9gqECCs" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/5pXk9gqECCs/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 22</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">A Thousand Villages Burned, Thirteen Villages Sunk, Years 239-240 AH</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=ZOhI_dD-fXQ" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/ZOhI_dD-fXQ/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 21</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Three Hundred Byzantine Ships at Damietta, Year 238 AH</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=00IaklADzao" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/00IaklADzao/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 20</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">A Judge Beaten Twenty Lashes Every Day, Year 237 AH</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=l_D_V5Vp9Fc" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/l_D_V5Vp9Fc/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 19</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">The Commander of Damascus Killed by a Mule, Year 236 AH</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=SSk8HaW6624" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/SSk8HaW6624/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 18</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Two Governors of Egypt and Four Great Men Gone, Year 235 AH</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=A_iekLvksUQ" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/A_iekLvksUQ/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 17</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">The Earthquake That Brought Down the Minaret of Damascus, Years 233 and 234 AH</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=vrDL2NSQc74" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/vrDL2NSQc74/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 16</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Ransoming 4,600 Captives in One Day, Year 231 AH</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=uXt7IrorBtU" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/uXt7IrorBtU/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 15</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">The Caliph Took Two Million Dinars From His Scribes</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=5oFbOIlUL6Q" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/5oFbOIlUL6Q/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 14</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Why Did the Caliph Order Every Statue in Egypt Broken? Hanzala ibn Safwan</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=YI4HnP8sQak" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/YI4HnP8sQak/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 13</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Umar ibn Abd al-Aziz&#x27;s Justice in Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=ZXt4pw2TGE8" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/ZXt4pw2TGE8/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 12</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">&quot;Milk the Blood Until It Runs Dry&quot;: Abd al-Malik ibn Rifa&#x27;a, Governor of Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=KgT79rlIvSo" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/KgT79rlIvSo/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 11</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Why Did Egypt Pray Friday in a Honey Market for Two Years? Qurra ibn Sharik, Governor of Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=nmI2jrV5XTA" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/nmI2jrV5XTA/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 10</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Why Was the Governor of Egypt Ordered to Erase His Uncle&#x27;s Traces? Abd Allah ibn Abd al-Malik in Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=kL-uX2sc0nA" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/kL-uX2sc0nA/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 9</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Why Was the First Islamic Coin Struck, and Who Struck It? Abd al-Aziz ibn Marwan in Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=kdN48UEtdcc" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/kdN48UEtdcc/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 8</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Who Dug a Trench Outside Cairo? Said ibn Yazid and Ibn Jahdam</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=5AQXg7m4TSE" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/5AQXg7m4TSE/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 7</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Egypt&#x27;s First Minaret? Maslama ibn Makhlad, may Allah be pleased with him</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=YNhDv6VvX-A" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/YNhDv6VvX-A/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 6</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Why Is This Grave Still Visited? Utba, Uqba ibn Amir, may Allah be pleased with him, and Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=cqccrwtzmvo" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/cqccrwtzmvo/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 5</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Malik al-Ashtar, may Allah have mercy on him, Appointed Governor of Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=Hj_oBzV1I4k" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/Hj_oBzV1I4k/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 4</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Four Months in Fustat: Qays ibn Saad, may Allah be pleased with him</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=xlG3V1cT19s" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/xlG3V1cT19s/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 3</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Ibn Abi Sarh, may Allah be pleased with him, and the Battle of the Masts, What the Sources Say</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=d62hoE1YX6Q" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/d62hoE1YX6Q/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 2</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">Amr ibn al-As, may Allah be pleased with him, the Conqueror Who Built Fustat</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a><a class="ep" href="https://www.youtube.com/watch?v=6HhjuS197Ko" target="_blank" rel="noopener">
+  <div class="thumb"><img src="https://i.ytimg.com/vi/6HhjuS197Ko/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="num">Episode 1</span><span class="play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></i></span></div>
+  <div class="body"><p class="t">the conquest of Egypt</p><span class="watch">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</a>
+    </div>
+  </div>
+</section>
 
-  <section id="about-author">
-    <h2>About the author</h2>
-    <p>Jamal al-Din Abu al-Mahasin Yusuf ibn Taghribirdi was a Mamluk-era Egyptian historian, born in Cairo around 1411 (some sources give slightly different years) and died in Cairo in 1470. He was the son of a Mamluk emir and studied under scholars including al-Ayni and al-Maqrizi. His main work is al-Nujum al-Zahira, a multi-volume chronicle of Egypt from the Islamic conquest to his own time (about 1453 in some descriptions). He also wrote al-Manhal al-Safi, a biographical dictionary.</p>
-    <p>Sources:</p>
-    <ul class="src">
-      <li><a href="https://en.wikipedia.org/wiki/Ibn_Taghribirdi">https://en.wikipedia.org/wiki/Ibn_Taghribirdi</a></li>
-      <li><a href="https://www.treccani.it/enciclopedia/ibn-taghribirdi-abu-l-mahasin/">https://www.treccani.it/enciclopedia/ibn-taghribirdi-abu-l-mahasin/</a></li>
-      <li><a href="https://www.mmsii.ugent.be/about/">https://www.mmsii.ugent.be/about/</a></li>
-    </ul>
-  </section>
+<section class="sec band" id="shorts">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Short clips</p>
+        <h2>Shorts</h2>
+        <p class="lede">Brief scenes from the book: a moment, an irony, or a story worth keeping, in under a minute.</p>
+      </div>
+      <a class="more" href="https://www.youtube.com/@mohmedsalhop656/shorts" target="_blank" rel="noopener">All shorts on YouTube <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="slist">
+<a class="srow" href="https://www.youtube.com/shorts/9u2_v17IyiA" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Dead or dismissed? An Egyptian governor the books disagree on</span></a><a class="srow" href="https://www.youtube.com/shorts/5j5IHaQ1t-k" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Why Did the Conquest Wait Seven Months at One Fortress?</span></a><a class="srow" href="https://www.youtube.com/shorts/mCRwvzPhXzw" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Why Was This Battle Called the Battle of the Masts?</span></a><a class="srow" href="https://www.youtube.com/shorts/UvowVmF5VAk" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Why Did a Governor of Egypt Order His Name Written on the Minarets?</span></a><a class="srow" href="https://www.youtube.com/shorts/F2vxwX95584" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">A New Governor Rode Into Egypt... and One Man Said a Line the Book Kept</span></a><a class="srow" href="https://www.youtube.com/shorts/_G51EItW4zQ" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Why did Umar, may Allah be pleased with him, order a pulpit broken?</span></a><a class="srow" href="https://www.youtube.com/shorts/Kszy1F24u7g" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">The fortress that held out for seven months</span></a><a class="srow" href="https://www.youtube.com/shorts/NOzl1BFEz94" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">A Dying Caliph&#x27;s Last Letter</span></a><a class="srow" href="https://www.youtube.com/shorts/XOSEKYuaIAU" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Egypt&#x27;s governor, never appointed: Hanzala ibn Safwan reached Egypt through his brother&#x27;s deputy appointment</span></a><a class="srow" href="https://www.youtube.com/shorts/26sZbNT_u4A" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">A king of India wrote to the caliph: Umar ibn Abd al-Aziz, may God have mercy on him, and the letter from the king of India</span></a><a class="srow" href="https://www.youtube.com/shorts/iolqEbsHf1o" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">The caliph&#x27;s answer to earthquakes: Umar ibn Abd al-Aziz, may God have mercy on him</span></a><a class="srow" href="https://www.youtube.com/shorts/tHAxnYYp4sk" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">A slave in Medina whom many quoted</span></a><a class="srow" href="https://www.youtube.com/shorts/tslZVEqtFvE" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">A jar of water that led to a canal</span></a><a class="srow" href="https://www.youtube.com/shorts/hS7H-LJjEUI" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">He Reached Egypt Too Sick to Pray: Abd al-Malik ibn Rifa&#x27;a</span></a><a class="srow" href="https://www.youtube.com/shorts/2uvjlMoc9Yk" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Fifty days of wind: Year 234 AH</span></a><a class="srow" href="https://www.youtube.com/shorts/pCCoR4yUDyw" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">O Lord, a Head for a Head — Suraij ibn Yunus | Year 235 AH</span></a><a class="srow" href="https://www.youtube.com/shorts/1RggUZThZfo" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">THE EARTHQUAKE</span></a><a class="srow" href="https://www.youtube.com/shorts/zY2KDdw5QK0" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">THE FORTRESS OF MARAND | Year 236 AH</span></a><a class="srow" href="https://www.youtube.com/shorts/bh4yoiwv6T4" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">A Vizier from a House of Magians</span></a><a class="srow" href="https://www.youtube.com/shorts/0UPThyHU758" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Year 237 AH: The Palace of the Bride at Samarra</span></a><a class="srow" href="https://www.youtube.com/shorts/7RywcEnSan8" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Year 238 AH: Three Hundred Ships on Damietta</span></a><a class="srow" href="https://www.youtube.com/shorts/VwxlLBYFZsQ" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">Years 239-240 AH: A Cry from the Sky in Khallat</span></a><a class="srow" href="https://www.youtube.com/shorts/6XJb-jbCHag" target="_blank" rel="noopener">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg></span><span class="st">242 AH: A White Bird Spoke at Aleppo</span></a>
+    </div>
+    <details class="more-list">
+      <summary>Show all 23 clips</summary>
+      <div class="slist">
 
-  <section id="subscribe">
-    <h2>Subscribe</h2>
-    <p>Subscribe to the channel to follow the new episodes daily.</p>
-    <p style="margin-top:1rem;"><a class="btn" href="https://www.youtube.com/@mohmedsalhop656">Subscribe on YouTube</a></p>
-  </section>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="sec paper" id="book">
+  <div class="wrap">
+    <p class="eyebrow">The book</p>
+    <h2>Al-Nujum al-Zahira: The Brilliant Stars of Egypt and Cairo</h2>
+    <div class="twocol">
+      <div>
+        <p>This series is based on Ibn Taghribirdi&#x27;s book Al-Nujum al-Zahira fi Muluk Misr wa&#x27;l-Qahira. Narrations are attributed to Ibn Taghribirdi and to the sources he transmitted from, episode by episode, from the Islamic conquest on.</p>
+        <p>Narrated, illustrated episodes from Ibn Taghribirdi&#x27;s book Al-Nujum al-Zahira fi Muluk Misr wa&#x27;l-Qahira, telling the history of Egypt and Cairo episode by episode, from the Islamic conquest on.</p>
+        <div class="facts">
+          <div class="fact"><b>Source</b><span>A primary chronicle</span></div>
+          <div class="fact"><b>Order</b><span>By Hijri year</span></div>
+          <div class="fact"><b>Scope</b><span>Egypt and Cairo</span></div>
+        </div>
+      </div>
+      <div class="orn"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M50 4 61 39 96 50 61 61 50 96 39 61 4 50 39 39Z"/><path d="M50 18 57 43 82 50 57 57 50 82 43 57 18 50 43 43Z"/><circle cx="50" cy="50" r="6"/><circle cx="50" cy="50" r="16" opacity=".6"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec author" id="author">
+  <div class="wrap">
+    <p class="eyebrow">The author</p>
+    <h2>Ibn Taghribirdi</h2>
+    <div class="twocol">
+      <div>
+        <p>Jamal al-Din Abu al-Mahasin Yusuf ibn Taghribirdi was a Mamluk-era Egyptian historian, born in Cairo around 1411 (some sources give slightly different years) and died in Cairo in 1470. He was the son of a Mamluk emir and studied under scholars including al-Ayni and al-Maqrizi. His main work is al-Nujum al-Zahira, a multi-volume chronicle of Egypt from the Islamic conquest to his own time (about 1453 in some descriptions). He also wrote al-Manhal al-Safi, a biographical dictionary.</p>
+        <p class="src-label">Sources</p>
+        <ul class="srcs"><li><a href="https://en.wikipedia.org/wiki/Ibn_Taghribirdi" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Ibn_Taghribirdi</a></li><li><a href="https://www.treccani.it/enciclopedia/ibn-taghribirdi-abu-l-mahasin/" target="_blank" rel="noopener">https://www.treccani.it/enciclopedia/ibn-taghribirdi-abu-l-mahasin/</a></li><li><a href="https://www.mmsii.ugent.be/about/" target="_blank" rel="noopener">https://www.mmsii.ugent.be/about/</a></li></ul>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>Full name</b><span>Jamal al-Din Abu al-Mahasin Yusuf ibn Taghribirdi</span></div>
+        <div class="fact"><b>Born</b><span>Cairo, c. 1411 CE</span></div>
+        <div class="fact"><b>Died</b><span>Cairo, 1470 CE</span></div>
+        <div class="fact"><b>Best known for</b><span>Al-Nujum al-Zahira and Al-Manhal al-Safi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="subscribe">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>A new episode every day</h2>
+      <p>Subscribe to the channel to follow the new episodes daily, and get the shorts on your phone.</p>
+      <a class="btn btn-primary" href="https://www.youtube.com/@mohmedsalhop656" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.8-1.8C19.3 5.1 12 5.1 12 5.1s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.8 1.8c1.5.4 8.8.4 8.8.4s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.2 23 12 23 12zM9.8 15.3V8.7l6.1 3.3-6.1 3.3z"/></svg>Subscribe on YouTube</a>
+    </div>
+  </div>
+</section>
 </main>
-<footer>Al-Nujum al-Zahira</footer>
+
+<footer class="ftr">
+  <div class="wrap fw">
+    <div>
+      <div style="font-family:var(--display);color:var(--gold);font-size:1.05rem">Brilliant Stars</div>
+      <div>Episodes and clips from Ibn Taghribirdi’s Al-Nujum al-Zahira.</div>
+      <div style="margin-top:6px">© 2026 — Every account is credited to Ibn Taghribirdi and his sources.</div>
+    </div>
+    <div class="fnav">
+      <a href="#episodes">Episodes</a>
+      <a href="#shorts">Shorts</a>
+      <a href="#book">The book</a>
+      <a href="https://www.youtube.com/@mohmedsalhop656" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
